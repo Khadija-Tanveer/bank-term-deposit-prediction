@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local data and downloaded archives
+bank_marketing.zip
+bank_marketing_data/
+bank_dataset/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
